@@ -1,0 +1,2 @@
+AUTOHUB ANIMATED WEBSITE
+Open index.html in a browser. Five connected pages, responsive layout, animated hero, car search/filter, and demo contact form. Vehicle data is illustrative. Contact enquiries remain in browser local storage and are not sent to a showroom.
